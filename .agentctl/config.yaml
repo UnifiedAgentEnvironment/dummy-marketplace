@@ -1,2 +1,2 @@
-apiVersion: agentctl.uac/v1.0.0
+apiVersion: agentctl.uac/v1
 profiles: [base, java, react, playwright]
