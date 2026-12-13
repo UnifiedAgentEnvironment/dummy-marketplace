@@ -1,2 +1,10 @@
-apiVersion: agentenv.uae/v1
-profiles: [base, react, playwright]
+apiVersion: uae@v1
+id: dummy
+name: Dummy Marketplace
+profiles:
+  - id: base
+    path: profiles/base/profile.yaml
+  - id: react
+    path: profiles/react/profile.yaml
+  - id: playwright
+    path: profiles/playwright/profile.yaml

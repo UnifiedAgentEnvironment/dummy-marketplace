@@ -1,6 +1,8 @@
+apiVersion: uae@v1
 id: playwright
 name: Playwright
 description: Browser test workflow hooks for the Bowling Scorecard demo.
+tags: testing
 activation: optional
 aiHooks:
   - id: playwright-session-start
