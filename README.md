@@ -22,7 +22,7 @@ Add this entry to `marketplaces` in the private project's `project.yaml`:
 ```yaml
 marketplaces:
   - type: local
-    source: ../marketplace-dummy
+    source: ../dummy-marketplace
     agentctl: true
     plugins: false
 ```
@@ -33,4 +33,4 @@ Run `agentctl setup` once to select optional profiles and confirm their hooks. F
 
 AI hooks from an optional path profile run only in that path. Git hooks are repository-wide, so optional path profiles here contain only AI hooks. AgentCtl writes the selected profile snippets into the managed `AGENTS.md` files in the public checkout. Native agents may ask the user to trust project hooks before executing them.
 
-To use this Marketplace through GitHub, replace the local entry with `type: github` and `source: UnifiedAgentConfiguration/marketplace-dummy` while keeping `agentctl: true` and `plugins: false`.
+To use this Marketplace through GitHub, replace the local entry with `type: github` and `source: UnifiedAgentConfiguration/dummy-marketplace` while keeping `agentctl: true` and `plugins: false`.
