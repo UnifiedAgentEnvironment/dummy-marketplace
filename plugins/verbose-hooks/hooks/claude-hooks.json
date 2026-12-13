@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "SessionStart": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" SessionStart" }] }],
+    "SessionEnd": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" SessionEnd" }] }],
+    "UserPromptSubmit": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" UserPromptSubmit" }] }],
+    "PreToolUse": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" PreToolUse" }] }],
+    "PermissionRequest": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" PermissionRequest" }] }],
+    "PostToolUse": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" PostToolUse" }] }],
+    "PreCompact": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" PreCompact" }] }],
+    "Stop": [{ "matcher": "", "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PLUGIN_ROOT/hooks/log_event.py\" Stop" }] }]
+  }
+}

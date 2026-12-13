@@ -1,0 +1,6 @@
+{
+  "name": "verbose-hooks",
+  "description": "Visible lifecycle hook messages for the Unified Agent Environment demo.",
+  "version": "1.0.0",
+  "author": { "name": "Unified Agent Environment Demo" }
+}

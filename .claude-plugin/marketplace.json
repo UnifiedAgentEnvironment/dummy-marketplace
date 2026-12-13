@@ -1,0 +1,12 @@
+{
+  "name": "dummy-marketplace",
+  "owner": { "name": "Unified Agent Environment Demo" },
+  "metadata": { "description": "Example marketplace with visible lifecycle hooks", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "verbose-hooks",
+      "source": "./plugins/verbose-hooks",
+      "description": "Prints lifecycle hook names and BOWLING_PROFILE for the demo."
+    }
+  ]
+}

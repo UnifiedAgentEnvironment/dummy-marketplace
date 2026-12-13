@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py SessionStart", "statusMessage": "Verbose hook: SessionStart" }] }],
+    "SessionEnd": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py SessionEnd", "statusMessage": "Verbose hook: SessionEnd" }] }],
+    "UserPromptSubmit": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py UserPromptSubmit", "statusMessage": "Verbose hook: UserPromptSubmit" }] }],
+    "PreToolUse": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py PreToolUse", "statusMessage": "Verbose hook: PreToolUse" }] }],
+    "PermissionRequest": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py PermissionRequest", "statusMessage": "Verbose hook: PermissionRequest" }] }],
+    "PostToolUse": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py PostToolUse", "statusMessage": "Verbose hook: PostToolUse" }] }],
+    "PreCompact": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py PreCompact", "statusMessage": "Verbose hook: PreCompact" }] }],
+    "PostCompact": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py PostCompact", "statusMessage": "Verbose hook: PostCompact" }] }],
+    "SubagentStart": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py SubagentStart", "statusMessage": "Verbose hook: SubagentStart" }] }],
+    "SubagentStop": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py SubagentStop", "statusMessage": "Verbose hook: SubagentStop" }] }],
+    "Stop": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py Stop", "statusMessage": "Verbose hook: Stop" }] }],
+    "Interrupt": [{ "hooks": [{ "type": "command", "command": "python3 ${PLUGIN_ROOT}/hooks/log_event.py Interrupt", "statusMessage": "Verbose hook: Interrupt" }] }]
+  }
+}

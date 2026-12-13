@@ -1,2 +1,2 @@
 apiVersion: agentenv.uae/v1
-profiles: [base, java, react, playwright]
+profiles: [base, react, playwright]

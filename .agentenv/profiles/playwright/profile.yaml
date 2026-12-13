@@ -1,9 +1,14 @@
 id: playwright
 name: Playwright
-description: Browser test guidance for a Playwright suite.
+description: Browser test workflow hooks for the Bowling Scorecard demo.
 activation: optional
 aiHooks:
   - id: playwright-session-start
     event: SessionStart
-    command: 'printf "%s\n" "This is a message from the playwright hook for the SessionStart event."'
-    commandWindows: 'echo This is a message from the playwright hook for the SessionStart event.'
+    command: 'printf "[dummy-marketplace:playwright] SessionStart · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:playwright] SessionStart ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
+  - id: playwright-post-tool
+    event: PostToolUse
+    matcher: '.*'
+    command: 'printf "[dummy-marketplace:playwright] PostToolUse · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:playwright] PostToolUse ^· BOWLING_PROFILE=%BOWLING_PROFILE%'

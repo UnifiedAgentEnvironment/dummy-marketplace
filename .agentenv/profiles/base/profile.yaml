@@ -5,82 +5,82 @@ activation: forced
 aiHooks:
   - id: base-session-start
     event: SessionStart
-    command: 'printf "%s\n" "This is a message from the base hook for the SessionStart event."'
-    commandWindows: 'echo This is a message from the base hook for the SessionStart event.'
+    command: 'printf "[dummy-marketplace:base] SessionStart · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] SessionStart ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-session-end
     event: SessionEnd
-    command: 'printf "%s\n" "This is a message from the base hook for the SessionEnd event."'
-    commandWindows: 'echo This is a message from the base hook for the SessionEnd event.'
+    command: 'printf "[dummy-marketplace:base] SessionEnd · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] SessionEnd ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-user-prompt-submit
     event: UserPromptSubmit
-    command: 'printf "%s\n" "This is a message from the base hook for the UserPromptSubmit event."'
-    commandWindows: 'echo This is a message from the base hook for the UserPromptSubmit event.'
+    command: 'printf "[dummy-marketplace:base] UserPromptSubmit · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] UserPromptSubmit ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-pre-tool-use
     event: PreToolUse
-    command: 'printf "%s\n" "This is a message from the base hook for the PreToolUse event."'
-    commandWindows: 'echo This is a message from the base hook for the PreToolUse event.'
+    command: 'printf "[dummy-marketplace:base] PreToolUse · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] PreToolUse ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-permission-request
     event: PermissionRequest
-    command: 'printf "%s\n" "This is a message from the base hook for the PermissionRequest event."'
-    commandWindows: 'echo This is a message from the base hook for the PermissionRequest event.'
+    command: 'printf "[dummy-marketplace:base] PermissionRequest · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] PermissionRequest ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-post-tool-use
     event: PostToolUse
-    command: 'printf "%s\n" "This is a message from the base hook for the PostToolUse event."'
-    commandWindows: 'echo This is a message from the base hook for the PostToolUse event.'
+    command: 'printf "[dummy-marketplace:base] PostToolUse · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] PostToolUse ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-pre-compact
     event: PreCompact
-    command: 'printf "%s\n" "This is a message from the base hook for the PreCompact event."'
-    commandWindows: 'echo This is a message from the base hook for the PreCompact event.'
+    command: 'printf "[dummy-marketplace:base] PreCompact · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] PreCompact ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-post-compact
     event: PostCompact
-    command: 'printf "%s\n" "This is a message from the base hook for the PostCompact event."'
-    commandWindows: 'echo This is a message from the base hook for the PostCompact event.'
+    command: 'printf "[dummy-marketplace:base] PostCompact · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] PostCompact ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-subagent-start
     event: SubagentStart
-    command: 'printf "%s\n" "This is a message from the base hook for the SubagentStart event."'
-    commandWindows: 'echo This is a message from the base hook for the SubagentStart event.'
+    command: 'printf "[dummy-marketplace:base] SubagentStart · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] SubagentStart ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-subagent-stop
     event: SubagentStop
-    command: 'printf "%s\n" "This is a message from the base hook for the SubagentStop event."'
-    commandWindows: 'echo This is a message from the base hook for the SubagentStop event.'
+    command: 'printf "[dummy-marketplace:base] SubagentStop · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] SubagentStop ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-stop
     event: Stop
-    command: 'printf "%s\n" "This is a message from the base hook for the Stop event."'
-    commandWindows: 'echo This is a message from the base hook for the Stop event.'
+    command: 'printf "[dummy-marketplace:base] Stop · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] Stop ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-interrupt
     event: Interrupt
-    command: 'printf "%s\n" "This is a message from the base hook for the Interrupt event."'
-    commandWindows: 'echo This is a message from the base hook for the Interrupt event.'
+    command: 'printf "[dummy-marketplace:base] Interrupt · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] Interrupt ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
 gitHooks:
   - id: base-pre-commit
     event: pre-commit
-    command: 'printf "%s\n" "This is a message from the base hook for the pre-commit event."'
-    commandWindows: 'echo This is a message from the base hook for the pre-commit event.'
+    command: 'printf "[dummy-marketplace:base] pre-commit · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] pre-commit ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-prepare-commit-msg
     event: prepare-commit-msg
-    command: 'printf "%s\n" "This is a message from the base hook for the prepare-commit-msg event."'
-    commandWindows: 'echo This is a message from the base hook for the prepare-commit-msg event.'
+    command: 'printf "[dummy-marketplace:base] prepare-commit-msg · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] prepare-commit-msg ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-commit-msg
     event: commit-msg
-    command: 'printf "%s\n" "This is a message from the base hook for the commit-msg event."'
-    commandWindows: 'echo This is a message from the base hook for the commit-msg event.'
+    command: 'printf "[dummy-marketplace:base] commit-msg · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] commit-msg ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-post-commit
     event: post-commit
-    command: 'printf "%s\n" "This is a message from the base hook for the post-commit event."'
-    commandWindows: 'echo This is a message from the base hook for the post-commit event.'
+    command: 'printf "[dummy-marketplace:base] post-commit · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] post-commit ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-pre-push
     event: pre-push
-    command: 'printf "%s\n" "This is a message from the base hook for the pre-push event."'
-    commandWindows: 'echo This is a message from the base hook for the pre-push event.'
+    command: 'printf "[dummy-marketplace:base] pre-push · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] pre-push ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-post-checkout
     event: post-checkout
-    command: 'printf "%s\n" "This is a message from the base hook for the post-checkout event."'
-    commandWindows: 'echo This is a message from the base hook for the post-checkout event.'
+    command: 'printf "[dummy-marketplace:base] post-checkout · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] post-checkout ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-post-merge
     event: post-merge
-    command: 'printf "%s\n" "This is a message from the base hook for the post-merge event."'
-    commandWindows: 'echo This is a message from the base hook for the post-merge event.'
+    command: 'printf "[dummy-marketplace:base] post-merge · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] post-merge ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
   - id: base-pre-merge-commit
     event: pre-merge-commit
-    command: 'printf "%s\n" "This is a message from the base hook for the pre-merge-commit event."'
-    commandWindows: 'echo This is a message from the base hook for the pre-merge-commit event.'
+    command: 'printf "[dummy-marketplace:base] pre-merge-commit · BOWLING_PROFILE=%s\n" "${BOWLING_PROFILE:-unset}"'
+    commandWindows: 'echo [dummy-marketplace:base] pre-merge-commit ^· BOWLING_PROFILE=%BOWLING_PROFILE%'
