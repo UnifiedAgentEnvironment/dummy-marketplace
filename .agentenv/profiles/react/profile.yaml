@@ -1,5 +1,7 @@
+apiVersion: uae@v1
 id: react
 name: React
+tags: frontend
 description: Frontend workflow hooks for the Bowling Scorecard demo.
 activation: optional
 aiHooks:

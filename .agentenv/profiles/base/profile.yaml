@@ -1,5 +1,7 @@
+apiVersion: uae@v1
 id: base
 name: Base
+tags: general
 description: Demonstrates every supported AI and Git hook event.
 activation: forced
 aiHooks:
