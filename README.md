@@ -2,6 +2,8 @@
 
 This local Marketplace uses `uae@v2` catalogs and profiles. It demonstrates profiles, native plugins, skills, agent defaults, and hook visibility for the Lane Five Bowling Scorecard.
 
+The catalog is stored in `.agentenv/marketplace.yaml`.
+
 ## AgentEnv profiles
 
 | Profile | Scope | Purpose |
@@ -11,7 +13,7 @@ This local Marketplace uses `uae@v2` catalogs and profiles. It demonstrates prof
 | `playwright` | Optional, selected for `playwright/` | Browser-test instructions and visible session/post-tool hooks. Its path-only command rules are skipped. |
 | `contributor` | Optional, selected at the repository root | Requests approval for the Claude Code `git commit` rule and asks before `git merge`. |
 
-Command rules follow the framework's [command rules contract](https://github.com/UnifiedAgentEnvironment/framework/blob/main/docs/PROJECT-CONFIGURATION.md#command-rules). AgentEnv support is planned in its `add-command-rules` OpenSpec change.
+Command rules follow the framework's [command rules contract](https://github.com/UnifiedAgentEnvironment/framework/blob/main/docs/PROJECT-CONFIGURATION.md#command-rules).
 
 The `java` example was removed. All hook messages are intentionally harmless and only print the event and environment value. Commands have Windows variants.
 
