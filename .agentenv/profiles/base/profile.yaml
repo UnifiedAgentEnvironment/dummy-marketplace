@@ -4,6 +4,12 @@ name: Base
 tags: general
 description: Demonstrates every supported AI and Git hook event.
 activation: forced
+commandRules:
+  - command: git add *
+    decision: allow
+  - command: git push *
+    decision: deny
+    justification: Pushes go through the review workflow.
 aiHooks:
   - id: base-session-start
     event: SessionStart

@@ -1,0 +1,12 @@
+apiVersion: uae@v2
+id: contributor
+name: Contributor
+description: Demonstrates root-scoped command rules requiring project approval.
+tags: general
+activation: optional
+commandRules:
+  - command: git commit *
+    decision: allow
+    agents: [claude-code]
+  - command: git merge *
+    decision: ask

@@ -4,6 +4,9 @@ name: Playwright
 description: Browser test workflow hooks for the Bowling Scorecard demo.
 tags: testing
 activation: optional
+commandRules:
+  - command: npx playwright test *
+    decision: allow
 aiHooks:
   - id: playwright-session-start
     event: SessionStart

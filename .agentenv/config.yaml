@@ -8,3 +8,5 @@ profiles:
     path: profiles/react/profile.yaml
   - id: playwright
     path: profiles/playwright/profile.yaml
+  - id: contributor
+    path: profiles/contributor/profile.yaml
