@@ -3,17 +3,5 @@
   "name": "verbose-hooks",
   "version": "1.0.0",
   "description": "Prints the lifecycle hook name and BOWLING_PROFILE so demo hook execution is visible.",
-  "license": "MIT",
-  "extensions": {
-    "com.openai": {
-      "interface": {
-        "displayName": "Verbose Demo Hooks",
-        "shortDescription": "Visible lifecycle hook messages",
-        "longDescription": "Shows each supported Codex lifecycle event and the configured BOWLING_PROFILE value.",
-        "developerName": "Unified Agent Environment Demo",
-        "category": "Developer tools",
-        "capabilities": []
-      }
-    }
-  }
+  "license": "MIT"
 }
