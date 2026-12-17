@@ -1,6 +1,6 @@
 # Unified Agent Environment demo Marketplace
 
-This local Marketplace demonstrates profiles, native plugins, skills, agent defaults, and hook visibility for the Lane Five Bowling Scorecard.
+This local Marketplace uses `uae@v2` catalogs and profiles. It demonstrates profiles, native plugins, skills, agent defaults, and hook visibility for the Lane Five Bowling Scorecard.
 
 ## AgentEnv profiles
 

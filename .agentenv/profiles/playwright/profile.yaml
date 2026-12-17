@@ -1,4 +1,4 @@
-apiVersion: uae@v1
+apiVersion: uae@v2
 id: playwright
 name: Playwright
 description: Browser test workflow hooks for the Bowling Scorecard demo.

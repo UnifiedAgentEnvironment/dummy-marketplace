@@ -1,4 +1,4 @@
-apiVersion: uae@v1
+apiVersion: uae@v2
 id: base
 name: Base
 tags: general
