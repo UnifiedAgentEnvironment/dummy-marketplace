@@ -25,4 +25,4 @@ The `java` example was removed. All hook messages are intentionally harmless and
 
 `skills/hello-world/SKILL.md` is a small example greeting skill. The project config selects it from this Marketplace as a standalone skill.
 
-The marketplace root also contains Codex and Claude Code agent defaults under `.agentenv/agents/`.
+The forced `base` profile provides native Codex and Claude Code settings under `.agentenv/profiles/base/agents/`. Optional profiles keep their agent-specific instructions in their own `agents/` directories.
